@@ -4,7 +4,7 @@ Because this library does not rerender the whole form when a field changes, ther
 
 The [listener components](https://github.com/) are wrappers around these hooks
 
-#### `useListener` hook
+## `useListener` hook
 The useListener hook listens for changes on a specific form's field. Behaves like useState. Because this hooks causes a rerender, you **shouldn't** use this hook in the same component as the form it is using (causes the whole form to rerender). You **should** always create a new component which contains the hook and use that.
 
 **Use the [Listener component](https://github.com/) if you want to use these hooks without creating a new component each time.**
@@ -66,10 +66,31 @@ function BreadForm() {
     );
 }
 ```
+### Parameters
+
+`useListener(form, name, onlyOnSetValues)`
+- `form` **(required)**: the form which contains the field to listen to.
+- `name` **(required)**: the name of the field to listen for. 
+- `onlyOnSetValues` **(default = false)**: true if you only want a rerender when all the form values got updated at once.
+
+### Return value
+
+Returns a object containing the following fields:
+```jsx
+{
+    value, // Current value of the listened field
+    defaultValue, // Default value of the listened field
+    setValue, // Function to update the value
+    dirty, // True if the field is modified (if not default value anymore)
+    error, // The error on this field
+    state, // The state of the form (contains isSubmitting)
+    form // The form this field belongs to
+}
+```
 
 ****
 
-#### `useAnyListener` hook
+## `useAnyListener` hook
 The useAnyListener hook listens for any change on a form. Behaves a lot like `useListener` but does not take a `name` parameter.
 
 **The same usage rules as `useListener` are applied.**
