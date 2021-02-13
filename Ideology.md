@@ -1,5 +1,3 @@
-Welcome to the typed-react-form wiki!
-
 # Table of contents
 
 - Basic usage
@@ -10,6 +8,10 @@ Welcome to the typed-react-form wiki!
 - Listener and Form hooks
 - Listener and Form components
 - Workings under the hood
+
+## Listeners
+
+Because this library does not rerender the whole form when a field changes, there must be a way to get notified about state changes. This is where listeners come in. 
 
 ## Ideology
 
