@@ -1,3 +1,5 @@
+# Getting started
+
 ## Step 1: Install
 
 ```
