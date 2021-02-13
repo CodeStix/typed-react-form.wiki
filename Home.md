@@ -39,7 +39,7 @@ function BasicFormExample() {
 
 ## Step 3: It's your turn
 
-Tweak the basic example form to your desire!
+Tweak the basic example to your desire!
 Find your next step here:
 - [Using FormInput, checkboxes, radio buttons]()
 - [Using FormTextArea]()
