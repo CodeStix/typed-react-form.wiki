@@ -1,4 +1,4 @@
-typed-react-form provides 2 types of hooks: listener hooks and form hooks. Listener cause rerenders and are used on forms, form hooks create forms and do not cause rerenders.
+**typed-react-form** provides 2 types of hooks: listener hooks and form hooks. Listener cause rerenders and are used on forms, form hooks create forms and do not cause rerenders.
 
 ## Listener hooks
 
@@ -7,10 +7,54 @@ Because this library does not rerender the whole form when a field changes, ther
 #### `useListener`
 The useListener hook listens for changes on a specific form's field. Behaves like useState. Because this hooks causes a rerender, you **shouldn't** use this hook in the same component as the form it is using (causes the whole form to rerender).
 
+**❌ Wrong usage** (causes form rerender)
+```jsx
+interface Bread {
+    color: string;
+    size: number;
+}
+
+function BreadForm() {
+    const form = useForm<Bread>({ color: "brown", size: 58 }, { isSubmitting: false });
+    // Causes whole form to rerender! Is not ok!
+    const { value } = useListener(form, "size");
+    return (
+        <form>
+            <FormInput form={form} type="text" name="color" />
+            <FormInput form={form} type="number" name="size" />
+            <span>{value > 50 ? "long" : "short"}</span>
+        </form>
+    );
+}
+```
+
+**✔️ Right usage**
+```jsx
+interface Bread {
+    color: string;
+    size: number;
+}
+
+function BreadSizeVisualizer(props: { form: FormState<Bread> }) {
+    // Listen for changes on the size field, behaves exactly like useState
+    const { value } = useListener(props.form, "size");
+    // State change only rerenders this component, not parent
+    return <span>{value > 50 ? "long" : "short"}</span>;
+}
+
+function BreadForm() {
+    const form = useForm<Bread>({ color: "brown", size: 58 }, { isSubmitting: false });
+    return (
+        <form>
+            <FormInput form={form} type="text" name="color" />
+            <FormInput form={form} type="number" name="size" />
+            <BreadSizeVisualizer form={form} />
+        </form>
+    );
+}
+```
+
 ****
-
-
-
 
 #### `useAnyListener`
 The useAnyListener hook listens for any change on a form.
