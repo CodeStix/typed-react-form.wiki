@@ -1,5 +1,3 @@
-# FormSelect
-
 A typed version of the default `select` element.
 
 ```jsx
