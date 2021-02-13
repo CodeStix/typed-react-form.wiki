@@ -11,34 +11,46 @@ yarn add typed-react-form
 
 Example of a simple type-safe form consisting of 2 fields, `firstName` and `lastName`. Logs resulting object to the console on submit.
 
+**When using `FormInput` it is required to pass the form, this is needed for type-checking.**
+
 ```jsx
 function BasicFormExample() {
+    // Use the useForm hook to create a new form state mananger. First parameter are the default values.
     const form = useForm({ firstName: "", lastName: "" }, { isSubmitting: false });
     return (
         <form
             onSubmit={(ev) => {
+                // Prevent the form from reloading the page
                 ev.preventDefault();
+                // form.values contains the form values
                 console.log("submit", form.values);
             }}
         >
+            {/* Use FormInput to create a type-safe and stateful <input />, it is required to pass form */}
             <FormInput form={form} type="text" name="firstName" />
             <FormInput form={form} type="text" name="lastName" />
+
+            {/* Triggers onSubmit when clicked */}
             <button>Submit</button>
         </form>
     );
 }
 ```
-**typed-react-form** provides the following form elements for you:
-- `<FormInput />`
-- `<FormSelect />`
-- `<FormTextArea />`
-- Error message: `<FormError />`
 
-All of these components are wrappers and abstractions around the `useListener` hook. Learn how to create your own custom form component/input [here](https://github.com/).
+## Step 3: It's your turn
 
-## Step 3: Documentation
+Tweak the basic example form to your desire!
+Find your next step here:
+- [Using FormInput, checkboxes, radio buttons]()
+- [Using FormTextArea]()
+- [Using FormSelect]()
+- [Using FormError]()
+- [Using validators]()
+- [Using with styled-components]()
+- [Creating custom inputs like FormInput]()
+- [Creating live updating JSON component]()
 
-Find your next step here...
+
 
 
 
