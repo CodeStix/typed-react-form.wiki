@@ -1,4 +1,7 @@
-The useListener hook listens for changes on a specific form's field. Behaves like useState. Because this hooks causes a rerender, you **shouldn't** use this hook in the same component as the form it is using (causes the whole form to rerender). You **should** always create a new component which contains the hook and use that.
+Because this library does not rerender the whole form component when a field changes, there must be a way to get notified about state changes. This is where listeners come in.
+
+The useListener hook listens for changes on a specific form's field. Behaves like useState. Because this hooks causes a rerender, you **shouldn't** use 
+this hook in the same component as the form it is using (causes the whole form to rerender). You **should** always create a new component which contains the hook and use that.
 
 To listen for all fields on a form instead of just one, use the `useAnyListener` hook instead.
 
