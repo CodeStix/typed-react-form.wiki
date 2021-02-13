@@ -1,4 +1,4 @@
-Creates a new form state manager.
+Creates a new form state manager. This hook does never cause a rerender.
 
 `useForm(defaultValues, defaultState, validator?, validateOnChange = true)`
 
