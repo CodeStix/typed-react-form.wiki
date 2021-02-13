@@ -68,7 +68,7 @@ function BreadForm() {
 ```
 ### Parameters
 
-`useListener(form, name, onlyOnSetValues)`
+`useListener(form, name, onlyOnSetValues = false)`
 - `form` **(required)**: the form which contains the field to listen to.
 - `name` **(required)**: the name of the field to listen for. 
 - `onlyOnSetValues` **(optional, false)**: true if you only want to rerender when all the form values got updated at once.
@@ -155,7 +155,7 @@ function BreadForm() {
 
 ### Parameters
 
-`useListener(form, name, onlyOnSetValues)`
+`useListener(form, name, onlyOnSetValues = false)`
 - `form` **(required)**: the form to listen for.
 - `onlyOnSetValues` **(optional, false)**: true if you only want to rerender when all the form values got updated at once.
 
