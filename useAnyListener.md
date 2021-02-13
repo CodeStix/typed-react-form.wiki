@@ -1,3 +1,5 @@
+Because this library does not rerender the whole form component when a field changes, there must be a way to get notified about state changes. This is where listeners come in.
+
 The useAnyListener hook listens for any change on a form. Behaves a lot like `useListener` but does not take a `name` parameter.
 
 To listen to just one field instead of every field, use the `useListener` hook instead.
