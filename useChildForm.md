@@ -1,4 +1,4 @@
-Creates a form based on another form's field. Use this with nested objects.
+Creates a form based on another form's field. Use this with nested objects. This hook does never cause a rerender.
 
 `useChildForm(parentForm, name)`
 
