@@ -16,7 +16,7 @@ Example of a simple type-safe form consisting of 2 fields, `firstName` and `last
 ```jsx
 function BasicFormExample() {
     // Use the useForm hook to create a new form state mananger. First parameter are the default values.
-    const form = useForm({ firstName: "", lastName: "" }, { isSubmitting: false });
+    const form = useForm({ firstName: "", lastName: "" });
     return (
         <form
             onSubmit={(ev) => {
@@ -50,6 +50,7 @@ Find your next step here:
 - [Using Array field]()
 - [Toggling a object field using checkbox]()
 - [Using with styled-components]()
+- [isSubmitting and custom state]()
 - [Creating custom inputs like FormInput]()
 - [Creating live updating JSON component]()
 
