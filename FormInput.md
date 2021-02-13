@@ -1,4 +1,4 @@
-A typed version of the default `input` element.
+A type-safe version of the default `input` element.
 
 The input transforms input values based on the `type` prop, which **currently supports the following input types**:
 
@@ -121,7 +121,8 @@ Make sure you pass along a `value` too, this is the value that will be set when 
 - The value of the checkbox when using primitive arrays.
 - The on-checked value of the checkbox when using the `setNullOnUncheck/setUndefinedOnUncheck` prop.
 
+***
 
-
+All of the input components are wrappers and abstractions around the `useListener` hook.
 
 
