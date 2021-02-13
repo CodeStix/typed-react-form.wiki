@@ -27,12 +27,12 @@ const form = useForm({
 ## Props
 
 #### `form` (required)
-The form or child form that contains the field so bind to this input.
+The form or child form that contains the field to bind to this select input.
 
 ***
 
 #### `name` (required)
-The name of the field in the form that will be bound to this input.
+The name of the field in the form that will be bound to this select input.
 
 ***
 
@@ -47,4 +47,4 @@ The className and/or style to set when this field has been modified. Default cla
 ***
 
 #### `disableOnSubmitting`
-Disable this input on submit? Default is `true`.
+Disable this select input on submit? Default is `true`.
