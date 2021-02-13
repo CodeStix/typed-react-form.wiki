@@ -1,4 +1,4 @@
-**typed-react-form** provides 2 types of hooks: listener hooks and form hooks. Listener cause rerenders and are used on forms, form hooks create forms and do not cause rerenders.
+**typed-react-form** provides 2 types of hooks: listener and form hooks. Listener hooks cause rerenders and are used on forms, form hooks create forms and do not cause rerenders.
 
 ## Listener hooks
 
@@ -52,6 +52,26 @@ function BreadForm() {
             <FormInput form={form} type="text" name="color" />
             <FormInput form={form} type="number" name="size" />
             <span>{value > 50 ? "long" : "short"}</span>
+        </form>
+    );
+}
+```
+
+**✔️ Right usage using `Listener` instead of `useListener`**
+```jsx
+interface Bread {
+    color: string;
+    size: number;
+}
+
+function BreadForm() {
+    const form = useForm<Bread>({ color: "brown", size: 58 }, { isSubmitting: false });
+    return (
+        <form>
+            <FormInput form={form} type="text" name="color" />
+            <FormInput form={form} type="number" name="size" />
+            {/* Use the Listener component, which wraps the useListener hook in a component. Does NOT cause a form rerender! */}
+            <Listener form={form} name="size" render={({ value }) => <span>{value > 50 ? "long" : "short"}</span>} />
         </form>
     );
 }
