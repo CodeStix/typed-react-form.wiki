@@ -1,11 +1,3 @@
-# Basic usage
-
-`typed-react-form` created the following form elements for you:
-- Input: `<FormInput />`
-- Select: `<FormSelect />`
-- Textarea: `<FormTextArea />`
-- Error message: `<FormError />`
-
 ## FormInput
 
 A typed version of the default `input` element. It also provides props to set error and dirty styles/classNames.
