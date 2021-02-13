@@ -71,11 +71,11 @@ function BreadForm() {
 `useListener(form, name, onlyOnSetValues)`
 - `form` **(required)**: the form which contains the field to listen to.
 - `name` **(required)**: the name of the field to listen for. 
-- `onlyOnSetValues` **(default = false)**: true if you only want a rerender when all the form values got updated at once.
+- `onlyOnSetValues` **(optional, false)**: true if you only want to rerender when all the form values got updated at once.
 
 ### Return value
 
-Returns a object containing the following fields:
+Returns a object containing the following fields, which you can destruct:
 ```jsx
 {
     value, // Current value of the listened field
@@ -86,6 +86,9 @@ Returns a object containing the following fields:
     state, // The state of the form (contains isSubmitting)
     form // The form this field belongs to
 }
+
+// Example usage
+const { value, setValue } = useListener(form, "fieldname");
 ```
 
 ****
@@ -148,4 +151,20 @@ function BreadForm() {
         </form>
     );
 }
+```
+
+### Parameters
+
+`useListener(form, name, onlyOnSetValues)`
+- `form` **(required)**: the form to listen for.
+- `onlyOnSetValues` **(optional, false)**: true if you only want to rerender when all the form values got updated at once.
+
+### Return value
+
+Returns the form that got passed as parameter, you can destructure it. 
+
+```jsx
+// Example usage
+const { values, defaultValues } = useAnyListener(form);
+// Same as form.values, form.defaultValues
 ```
