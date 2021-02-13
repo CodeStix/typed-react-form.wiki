@@ -1,6 +1,7 @@
 The useAnyListener hook listens for any change on a form. Behaves a lot like `useListener` but does not take a `name` parameter.
 
-**The same usage rules as `useListener` are applied.**
+To listen to just one field instead of every field, use the `useListener` hook instead.
+
 **Use the [AnyListener component](https://github.com/) if you want to use these hooks without creating a new component each time.**
 
 **✔️ Right usage**
