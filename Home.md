@@ -10,3 +10,12 @@ Welcome to the typed-react-form wiki!
 - Listener and Form hooks
 - Listener and Form components
 - Workings under the hood
+
+## Ideology
+
+**typed-react-form** was created from the group up to work with typescript. There had to be a way to nest objects and arrays, but that wasn't trivial, there is no type-safe way to split field name props, this is how non-typed form management libraries do it. The solution is child forms.
+
+### Visual representation
+
+![visual representation](https://github.com/CodeStix/typed-react-form/raw/master/example/public/workings2.png)
+
