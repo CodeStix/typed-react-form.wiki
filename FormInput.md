@@ -71,28 +71,39 @@ Checkboxes behave like a boolean field by default, but when given a value, it be
 #### `form` (required)
 The form or child form that contains the field so bind to this input.
 
+***
+
 #### `name` (required)
 The name of the field in the form that will be bound to this input.
+
+***
 
 #### `errorClassName` and `errorStyle`
 The className and/or style to set when there is an error on this field. Default className is `typed-form-error`.
 
+***
+
 #### `dirtyClassName` and `dirtyStyle`
 The className and/or style to set when this field has been modified. Default className is `typed-form-dirty`.
 
-#### `disableOnSubmitting`
+***
 
+#### `disableOnSubmitting`
 Disable this input on submit? Default is `true`.
 
-#### `dateAsNumber` (only type="date")
+***
 
+#### `dateAsNumber` (only type="date")
 Serialize this fields value as a timestamp instead of a Date object.
 
-#### `setNullOnUncheck` and `setUndefinedOnUncheck` (only type="checkbox")
+***
 
+#### `setNullOnUncheck` and `setUndefinedOnUncheck` (only type="checkbox")
 When using one of these props, the form will set null/undefined on the field when unchecked. This prop is only valid for checkboxes. (Can mimic the same behaviour with radio buttons using value props).
 
 Make sure you pass along a `value` too, this is the value that will be set when it gets checked again. Not doing so, will cause a console warning.
+
+***
 
 #### `value` (only type="radio" or type="checkbox")
 - The value of the radio button when using multi-value fields.
