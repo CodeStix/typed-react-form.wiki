@@ -1,5 +1,3 @@
-# FormTextArea
-
 A typed component that wraps the default `textarea` element.
 
 ```jsx
