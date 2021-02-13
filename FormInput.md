@@ -7,11 +7,12 @@ The input transforms input values based on the `type` prop, is currently support
 ```jsx
 const form = useForm({
     name: "codestix",
-    age: 20,
+    age: 19,
     birthDate: new Date(),
     birthDateTimestamp: new Date().getTime(),
-    likePasta: true,
-    gender
+    likePasta: false,
+    gender: "male",
+    favoriteDrinks: ["coffee"]
 });
 
 // String field
@@ -41,14 +42,14 @@ Radio buttons must be given a value, and can be used for fields of different typ
 <FormInput form={form} type="radio" name="gender" value="male" />
 <FormInput form={form} type="radio" name="gender" value="female" />
 
-// Boolean field, multiple inputs can reference the same field
+// Boolean field
 <FormInput form={form} type="radio" name="likePasta" value={true} />
 <FormInput form={form} type="radio" name="likePasta" value={false} />
 ```
 
 ### Checkboxes
 
-Checkboxes behave like a boolean field by default, but when given a value, it behaves as a primitive array field (like a select with multiple = true). They can also set values on check/uncheck, this is useful for toggling object fields.
+Checkboxes behave like a boolean field by default, but when given a value, it behaves as a primitive array field (like a select with multiple = true). They can also set values on check/uncheck, this is useful for toggling fields.
 
 ```jsx
 // Boolean field
@@ -59,4 +60,14 @@ Checkboxes behave like a boolean field by default, but when given a value, it be
 <FormInput form={form} type="checkbox" name="favoriteDrinks" value="fanta" />
 <FormInput form={form} type="checkbox" name="favoriteDrinks" value="beer" />
 
+// Toggling other field, notice setNullOnUncheck and value=""
+<FormInput form={form} type="checkbox" name="description" setNullOnUncheck value="" />
+<Listener form={form} name="description" render={({ value }) => value !== null && <FormTextArea form={form} name="description" />} />
 ```
+
+#### setNullOnUncheck/setUndefinedOnUncheck
+
+When using one of these props, the form will set null/undefined on the field when unchecked. This prop is only valid for checkboxes. (Can mimic the same behaviour with radio buttons using value prop).
+
+Make sure you pass along a `value` too, this is the value that will be set when it gets checked again. Not doing so, will cause a console warning.
+
