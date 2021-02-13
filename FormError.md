@@ -17,7 +17,7 @@ const form = useForm(
 
 ## Custom error component
 
-Because this components doesn't have a lot of functionality (only props are `form` and `name`), it is recommended to create a FormError component yourself.
+Because this component doesn't have a lot of functionality (only props are `form` and `name`), it is recommended to create a FormError component yourself.
 
 Below is an example of a custom form error component.
 
