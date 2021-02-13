@@ -62,6 +62,7 @@ Checkboxes behave like a boolean field by default, but when given a value, it be
 
 // Toggling other field, notice setNullOnUncheck and value=""
 <FormInput form={form} type="checkbox" name="description" setNullOnUncheck value="" />
+// Listens to changes on the description field, and hides the textarea when the value is null
 <Listener form={form} name="description" render={({ value }) => value !== null && <FormTextArea form={form} name="description" />} />
 ```
 
