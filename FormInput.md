@@ -82,7 +82,7 @@ You **cannot** use FormInput to create a submit button (type="submit"). Use one 
 ## Props
 
 #### `form` (required)
-The form or child form that contains the field so bind to this input.
+The form or child form that contains the field to bind to this input.
 
 ***
 
