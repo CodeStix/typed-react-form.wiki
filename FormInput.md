@@ -1,6 +1,6 @@
 A typed version of the default `input` element.
 
-The input transforms input values based on the `type` prop, is currently supports the following types:
+The input transforms input values based on the `type` prop, which **currently supports the following input types**:
 
 ```jsx
 const form = useForm({
@@ -23,7 +23,7 @@ const form = useForm({
 // Date field
 <FormInput form={form} type="date" name="birthDate" />
 
-// Number field which represents timestamp
+// Timestamp (number as a date) field
 <FormInput form={form} type="date" name="birthDateTimestamp" dateAsNumber />
 
 // Boolean field
