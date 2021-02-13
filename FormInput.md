@@ -99,7 +99,7 @@ Serialize this fields value as a timestamp instead of a Date object.
 ***
 
 #### `setNullOnUncheck` and `setUndefinedOnUncheck` (only type="checkbox")
-When using one of these props, the form will set null/undefined on the field when unchecked. This prop is only valid for checkboxes. (Can mimic the same behaviour with radio buttons using value props).
+When using one of these props, the checkbox will set null/undefined on the field when unchecked. This prop is only valid for checkboxes. (Can mimic the same behaviour with radio buttons using value props).
 
 Make sure you pass along a `value` too, this is the value that will be set when it gets checked again. Not doing so, will cause a console warning.
 
