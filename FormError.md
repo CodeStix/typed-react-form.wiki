@@ -1,4 +1,3 @@
-# FormError
 A very simple field error component. 
 
 ```jsx
