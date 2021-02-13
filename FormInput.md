@@ -1,5 +1,3 @@
-## FormInput
-
 A typed version of the default `input` element.
 
 The input transforms input values based on the `type` prop, is currently supports the following types:
