@@ -1,6 +1,6 @@
 ## FormInput
 
-A typed version of the default `input` element. It also provides props to set error and dirty styles/classNames.
+A typed version of the default `input` element.
 
 The input transforms input values based on the `type` prop, is currently supports the following types:
 
@@ -12,7 +12,8 @@ const form = useForm({
     birthDateTimestamp: new Date().getTime(),
     likePasta: false,
     gender: "male",
-    favoriteDrinks: ["coffee"]
+    favoriteDrinks: ["coffee"],
+    description: "Someone who dislikes coffee"
 });
 
 // String field
@@ -65,6 +66,16 @@ Checkboxes behave like a boolean field by default, but when given a value, it be
 // Listens to changes on the description field, and hides the textarea when the value is null
 <Listener form={form} name="description" render={({ value }) => value !== null && <FormTextArea form={form} name="description" />} />
 ```
+
+### Submit
+
+You **cannot** use FormInput to create a submit button (type="submit"). Use one of the following alternatives:
+- ```jsx
+  <input type="submit" value="Click here to submit"/>
+  ```
+- ```jsx
+  <button>Click here to submit</button>
+  ```
 
 ## Props
 
