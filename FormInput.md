@@ -66,9 +66,25 @@ Checkboxes behave like a boolean field by default, but when given a value, it be
 <Listener form={form} name="description" render={({ value }) => value !== null && <FormTextArea form={form} name="description" />} />
 ```
 
-#### setNullOnUncheck/setUndefinedOnUncheck
+#### Checkbox prop: `setNullOnUncheck/setUndefinedOnUncheck`
 
 When using one of these props, the form will set null/undefined on the field when unchecked. This prop is only valid for checkboxes. (Can mimic the same behaviour with radio buttons using value prop).
 
 Make sure you pass along a `value` too, this is the value that will be set when it gets checked again. Not doing so, will cause a console warning.
+
+## Props
+
+### `form` (required)
+The form or child form that contains the field so bind to this input.
+
+### `name` (required)
+The name of the field in the form that will be bound to this input.
+
+### `value` (only radio/checkbox)
+- The value of the radio button when using multi-value fields.
+- The value of the checkbox when using primitive arrays.
+- The on-check value of the checkbox when using the `setNullOnUncheck/setUndefinedOnUncheck` prop.
+
+
+
 
