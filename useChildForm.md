@@ -1,0 +1,12 @@
+Creates a form based on another form's field. Use this with nested objects.
+
+`useChildForm(parentForm, name)`
+
+- `parentForm` **(required)**: The parent form that contains the field to create a child form for.
+- `name` **(required)**: The name of the field in the parent form to create a child form for.
+
+## Returns
+
+A `ChildFormState` object.
+
+
