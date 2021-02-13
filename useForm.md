@@ -6,3 +6,7 @@ Creates a new form state manager.
 - `defaultState` **(required)**: The default state of the form. Form state contains variables like isSubmitting, isLoading etc.
 - `validator` **(optional)**: The validator of this form.
 - `validateOnChange` **(optional, true)**: True if you want to validate each time a value changes, when false, you have to call `form.validate()` yourself.
+
+## Returns
+
+A `FormState` object.
