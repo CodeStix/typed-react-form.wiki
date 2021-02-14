@@ -41,4 +41,4 @@ const CustomInput: StyledFix<typeof FormInput, { primaryColor: string }> = style
 `;
 ```
 
-There must be a better way to fix this, this is a temporary solution.
+🤔 There must be a better way to fix this, this is a temporary solution.
