@@ -11,12 +11,13 @@ The initial values of the form. When this parameter changes, the form's default 
 #### `defaultState` **(optional, {isSubmitting: false})**
 
 The default state of the form. Form state contains variables like isSubmitting and other user defined form states.
+
 ```jsx
 const form = useForm({ name: "John" }); // form.state = { isSumitting: false } by default.
 
 // Usage with a custom isLoading state.
 // You can update the state using `form.setState`. Every child form can access and update this state too.
-const form = useForm({ name: "John" }, { isSubmitting: false, isLoading: false }); 
+const form = useForm({ name: "John" }, { isSubmitting: false, isLoading: false });
 ```
 
 #### `validator` **(optional)**

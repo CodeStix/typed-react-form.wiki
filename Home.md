@@ -45,14 +45,14 @@ Find your next step here:
 - [Using FormTextArea](https://github.com/CodeStix/typed-react-form/wiki/FormTextArea)
 - [Using FormSelect](https://github.com/CodeStix/typed-react-form/wiki/FormSelect)
 - [Using FormError](https://github.com/CodeStix/typed-react-form/wiki/FormError)
+- [Using Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
+- [Using Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) 
 - [Using validators](https://github.com/CodeStix/typed-react-form/wiki/Validators)
-- [Using Object field](https://github.com/CodeStix/typed-react-form/wiki/ChildForm)
-- [Using Array field]()
-- [Toggling a object field using checkbox]()
+- [Toggling a object field using checkbox](https://github.com/CodeStix/typed-react-form/wiki/Toggling-a-field)
 - [Using with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
-- [isSubmitting and custom state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false)
-- [Creating custom inputs like FormInput]()
-- [Creating live updating JSON component]()
+- [isSubmitting and custom global form state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false)
+- ~~[Creating custom inputs like FormInput]()~~ Documentation WIP
+- ~~[Creating live updating JSON component]()~~ Documentation WIP
 
 
 

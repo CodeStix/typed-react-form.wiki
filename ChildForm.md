@@ -1,36 +1,23 @@
-Use the `ChildForm` component if you want to use type-safe object fields. This is a wrapper around `useChildForm`.
+Use the `ChildForm` component if you want to make fields inside an object field available to inputs. This is a wrapper around `useChildForm`.
 
-## Props 
+## Props
 
+#### `parent` (required)
 
+The parent form which contains the object field to create a child form for.
 
-## Usage
+---
 
-```jsx
-function PersonForm() {
-    const form = useForm({ name: "John", info: { email: "john@example.com", age: 20 } }, { isSubmitting: false });
-    return (
-        <form
-            onSubmit={(ev) => {
-                ev.preventDefault();
-                console.log("submit", form.values);
-            }}
-        >
-            {/* Input on root form */}
-            <FormInput form={form} type="text" name="name" />
-            <ChildForm
-                parent={form}
-                name="info"
-                render={(form) => (
-                    <>
-                        {/* Inputs on child form, use the newly passed form */}
-                        <FormInput form={form} type="text" name="email" />
-                        <FormInput form={form} type="number" name="age" />
-                    </>
-                )}
-            />
-            <button>Submit</button>
-        </form>
-    );
-}
-```
+#### `name` (required)
+
+The name of the field in the parent form to create
+
+---
+
+#### `render` (required)
+
+A function that renders, and creates inputs for the child form, which is passed as a parameter.
+
+### Advanced
+
+You can also use this component on array fields, but `ArrayListener` or `useArrayListener` is preferred because it provides useful array manipulation functions and optimizations.
