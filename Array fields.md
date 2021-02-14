@@ -3,10 +3,51 @@ To create dynamic array fields, you should use the `ArrayForm` component or `use
 - [ArrayForm](https://github.com/CodeStix/typed-react-form/wiki/ArrayForm)
 - [useArrayForm](https://github.com/CodeStix/typed-react-form/wiki/useArrayForm)
 
-## Examples
+If you have an array field with a constant size, you should probably just use `ChildForm`.
+
+## Dynamic array examples
+
+✔️ **Dynamic string array field using `ArrayForm`**
+```jsx
+function NotesList() {
+    const form = useForm({
+        notes: ["Do the dishes", "Go outside", "Drink some water"]
+    });
+    return (
+        <form
+            onSubmit={(ev) => {
+                ev.preventDefault();
+                console.log("submit", form.values);
+            }}
+        >
+            <ArrayForm
+                parent={form}
+                name="notes"
+                render={({ form, values, append, remove }) => (
+                    <>
+                        {values.map((_, i) => (
+                            <div key={i}>
+                                <FormInput form={form} name={i} />
+                                <button type="button" onClick={() => remove(i)}>
+                                    Remove
+                                </button>
+                            </div>
+                        ))}
+                        <button type="button" onClick={() => append("New note")}>
+                            Add note
+                        </button>
+                    </>
+                )}
+            />
+            <button>Submit</button>
+        </form>
+    );
+}
+```
 
 
-✔️ **Object array field using `ArrayForm`**
+
+✔️ **Dynamic object array field using `ArrayForm`**
 ```jsx
 function ShoppingListForm() {
     const form = useForm({
@@ -63,7 +104,7 @@ function ShoppingListForm() {
 }
 ```
 
-✔️ **Object array field with seperate component for each child form and `useArrayForm` usage**
+✔️ **Dynamic object array field with seperate component for each child form and using `useArrayForm`**
 ```jsx
 interface ShoppingListItem {
     name: string;
@@ -120,6 +161,50 @@ function ShoppingListItemForm(props: { parent: FormState<ShoppingListItem[]>; in
                 Remove
             </button>
         </div>
+    );
+}
+```
+
+## Static array example
+
+A static array always has the same size, `ChildForm` can be used, and the index into the array can be given using the name prop.
+
+```jsx
+function SettingsForm() {
+    const form = useForm({
+        settings: [
+            { name: "Enable email", value: true },
+            { name: "Enable notifications", value: false }
+        ]
+    });
+    return (
+        <form
+            onSubmit={(ev) => {
+                ev.preventDefault();
+                console.log("submit", form.values);
+            }}
+        >
+            <ChildForm // First child form is array
+                parent={form}
+                name="settings"
+                render={(form) =>
+                    form.values.map((_, i) => (
+                        <ChildForm // Second child form is object in array 
+                            key={i}
+                            parent={form}
+                            name={i}
+                            render={(form) => (
+                                <div>
+                                    <p>{form.values.name}</p>
+                                    <FormInput form={form} name="value" type="checkbox" />
+                                </div>
+                            )}
+                        />
+                    ))
+                }
+            />
+            <button>Submit</button>
+        </form>
     );
 }
 ```
