@@ -41,16 +41,16 @@ function BasicFormExample() {
 
 Tweak the basic example to your desire!
 Find your next step here:
-- [Using FormInput, checkboxes, radio buttons]()
-- [Using FormTextArea]()
-- [Using FormSelect]()
-- [Using FormError]()
-- [Using validators]()
-- [Using Object field]()
+- [Using FormInput, checkboxes, radio buttons](https://github.com/CodeStix/typed-react-form/wiki/FormInput)
+- [Using FormTextArea](https://github.com/CodeStix/typed-react-form/wiki/FormTextArea)
+- [Using FormSelect](https://github.com/CodeStix/typed-react-form/wiki/FormSelect)
+- [Using FormError](https://github.com/CodeStix/typed-react-form/wiki/FormError)
+- [Using validators](https://github.com/CodeStix/typed-react-form/wiki/Validators)
+- [Using Object field](https://github.com/CodeStix/typed-react-form/wiki/ChildForm)
 - [Using Array field]()
 - [Toggling a object field using checkbox]()
-- [Using with styled-components]()
-- [isSubmitting and custom state]()
+- [Using with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
+- [isSubmitting and custom state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false)
 - [Creating custom inputs like FormInput]()
 - [Creating live updating JSON component]()
 
