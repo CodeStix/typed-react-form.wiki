@@ -1,4 +1,8 @@
-The `ChildForm` component is a wrapper around useChildForm.
+Use the `ChildForm` component if you want to use type-safe object fields. This is a wrapper around `useChildForm`.
+
+## Props 
+
+
 
 ## Usage
 
