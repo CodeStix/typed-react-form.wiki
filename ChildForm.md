@@ -20,4 +20,6 @@ A function that renders, and creates inputs for the child form, which is passed 
 
 ### Advanced
 
-You can also use this component on array fields, but `ArrayListener` or `useArrayListener` is preferred because it provides useful array manipulation functions and optimizations.
+You can also use this component on array fields, but `ArrayForm` or `useArrayForm` is preferred because it provides useful array manipulation functions and optimizations.
+
+This component does not render its content when the form is empty (happens when its field has been assigned `null` or `undefined`).

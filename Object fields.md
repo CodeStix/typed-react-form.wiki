@@ -1,4 +1,4 @@
-To create inputs for fields in objects, child form are used. You can do this using the `ChildForm` component or `useChildForm` hook.
+To be able to create inputs for fields in objects, child form are used. You can do this using the `ChildForm` component or `useChildForm` hook.
 
 -   [useChildForm](https://github.com/CodeStix/typed-react-form/wiki/useChildForm)
 -   [ChildForm](https://github.com/CodeStix/typed-react-form/wiki/ChildForm)
