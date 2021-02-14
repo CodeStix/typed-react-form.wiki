@@ -2,10 +2,30 @@ Creates a new form state manager. This hook does never cause a rerender.
 
 `useForm(defaultValues, defaultState, validator?, validateOnChange = true)`
 
-- `defaultValues` **(required)**: The initial values of the form. When this parameter changes (ex: when using with useState), the form's default values are updated too.
-- `defaultState` **(required)**: The default state of the form. Form state contains variables like isSubmitting, isLoading etc.
-- `validator` **(optional)**: The validator of this form.
-- `validateOnChange` **(optional, true)**: True if you want to validate each time a value changes, when false, you have to call `form.validate()` yourself.
+## Parameters
+
+#### `defaultValues` **(required)**
+
+The initial values of the form. When this parameter changes, the form's default values are updated too. (props/state change)
+
+#### `defaultState` **(optional, {isSubmitting: false})**
+
+The default state of the form. Form state contains variables like isSubmitting and other user defined form states.
+```jsx
+const form = useForm({ name: "John" }); // form.state = { isSumitting: false } by default.
+
+// Usage with a custom isLoading state.
+// You can update the state using `form.setState`. Every child form can access and update this state too.
+const form = useForm({ name: "John" }, { isSubmitting: false, isLoading: false }); 
+```
+
+#### `validator` **(optional)**
+
+The validator of this form, which is a function that accepts form values and returns errors for these values in the same object structure.
+
+#### `validateOnChange` **(optional, true)**
+
+True if you want to validate each time a value changes, when false, you have to call `form.validate()` yourself.
 
 ## Returns
 
