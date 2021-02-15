@@ -8,7 +8,7 @@ The input transforms its value based on the `type` prop, which **currently suppo
 - `checkbox`
 - `radio`
 
-It is allowed to use multiple inputs on the same field, all of them will be synchronized.
+It is allowed to use multiple inputs on the same field, all of them will be synchronized. These inputs are given a `className` when errored (`typed-form-error`) or modified (`typed-form-dirty`) by default.
 
 ## Examples
 
@@ -71,7 +71,9 @@ Checkboxes behave like a boolean field by default, but when given a value, it be
 
 // Toggling other field, notice setNullOnUncheck and value=""
 <FormInput form={form} type="checkbox" name="description" setNullOnUncheck value="" />
-// Listens to changes on the description field, and hides the textarea when the value is null
+// Option 1: Use the hideWhenNull prop
+<FormTextArea form={form} name="description" hideWhenNull />
+// Option 2: Listen for changes on the description field, and hide the textarea when the value is null. More flexibility.
 <Listener form={form} name="description" render={
     ({ value }) => value !== null && <FormTextArea form={form} name="description" />
 }/>
@@ -89,12 +91,12 @@ You **cannot** use FormInput to create a submit button (type="submit"). Use one 
 
 ## Props
 
-#### `form` (required)
+#### `form` **(required)**
 The form or child form that contains the field to bind to this input.
 
 ***
 
-#### `name` (required)
+#### `name` **(required)**
 The name of the field in the form that will be bound to this input.
 
 ***
@@ -119,6 +121,12 @@ Serialize this fields value as a timestamp instead of a Date object.
 
 ***
 
+#### `hideWhenNull`
+
+Set this prop if you want to hide this input when its field value is `null/undefined`. Default is `false`.
+
+***
+
 #### `setNullOnUncheck` and `setUndefinedOnUncheck` (only type="checkbox")
 When using one of these props, the checkbox will set null/undefined on the field when unchecked. This prop is only valid for checkboxes. (Can mimic the same behaviour with radio buttons using value props).
 
@@ -133,6 +141,5 @@ Make sure you pass along a `value` too, this is the value that will be set when 
 
 ***
 
-All of the input components are wrappers and abstractions around the `useListener` hook.
-
+All of the input components are wrappers and abstractions around the [`useListener`](https://github.com/CodeStix/typed-react-form/wiki/useListener) hook. Using this hook, you can create your own [custom inputs](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs).
 

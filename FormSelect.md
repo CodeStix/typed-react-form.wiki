@@ -1,5 +1,7 @@
 A stateful, type-checked form `select` element.
 
+These inputs are given a `className` when errored (`typed-form-error`) or modified (`typed-form-dirty`) by default.
+
 ```jsx
 const form = useForm({
     language: "english",
@@ -46,3 +48,9 @@ The className and/or style to set when this field has been modified. Default cla
 
 #### `disableOnSubmitting`
 Disable this select input on submit? Default is `true`.
+
+
+***
+#### `hideWhenNull`
+
+Set this prop if you want to hide this input when its field value is `null/undefined`. Default is `false`.

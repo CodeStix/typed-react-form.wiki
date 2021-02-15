@@ -1,9 +1,9 @@
-To create dynamic array fields, you should use the `ArrayForm` component or `useArrayForm` hook. These are wrappers around `useChildForm` which provide useful functions and optimizations for arrays.
+To create dynamic array fields, you should use the [`ArrayForm`](https://github.com/CodeStix/typed-react-form/wiki/ArrayForm) component or [`useArrayForm`](https://github.com/CodeStix/typed-react-form/wiki/useArrayForm) hook. These are wrappers around [`useChildForm`](https://github.com/CodeStix/typed-react-form/wiki/useChildForm) which provide useful functions and optimizations for arrays.
 
 - [ArrayForm](https://github.com/CodeStix/typed-react-form/wiki/ArrayForm)
 - [useArrayForm](https://github.com/CodeStix/typed-react-form/wiki/useArrayForm)
 
-If you have an array field with a constant size, you should probably just use `ChildForm`. (See bottom for examples)
+If you have an array field with a constant size, you should probably just use [`ChildForm`](https://github.com/CodeStix/typed-react-form/wiki/ChildForm). (See bottom for examples)
 
 ## Dynamic array examples
 
@@ -167,7 +167,7 @@ function ShoppingListItemForm(props: { parent: FormState<ShoppingListItem[]>; in
 
 ## Fixed array example
 
-A fixed array always has the same size, `ChildForm` is used, and the index into the array is given using the name prop.
+A fixed array always has the same size, [`ChildForm`](https://github.com/CodeStix/typed-react-form/wiki/ChildForm) is used, and the index into the array is given using the name prop.
 
 ✔️ **Fixed array field containing strings**
 ```jsx

@@ -2,7 +2,7 @@ Use the `ChildForm` component if you want to make fields inside an object field 
 
 ## Props
 
-#### `parent` (required)
+#### `form` (required)
 
 The parent form which contains the object field to create a child form for.
 
@@ -18,8 +18,8 @@ The name of the field in the parent form to create
 
 A function that renders, and creates inputs for the child form, which is passed as a parameter.
 
-### Advanced
+## Advanced
 
-You can also use this component on array fields (index as name), but `ArrayForm` or `useArrayForm` is preferred when you want to create [dynamic array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields). It provides useful array manipulation functions and optimizations.
+You can also use this component on array fields (index as name), but [`ArrayForm`](https://github.com/CodeStix/typed-react-form/wiki/ArrayForm) or [`useArrayForm`](https://github.com/CodeStix/typed-react-form/wiki/useArrayForm) is preferred when you want to create [dynamic array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields). It provides useful array manipulation functions and optimizations.
 
 This component does not render its content when the form is empty (happens when its field has been assigned `null`, `undefined` or `{}`).

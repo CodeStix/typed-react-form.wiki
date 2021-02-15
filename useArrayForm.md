@@ -4,7 +4,7 @@ A hook that provides array manipulation functions and optimizations for an array
 
 ## Parameters
 
-#### `parent` **(required)**
+#### `parentForm` **(required)**
 
 The parent form which contains the array field to create a array child form for.
 

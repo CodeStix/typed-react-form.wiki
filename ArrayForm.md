@@ -2,7 +2,7 @@ A component that provides array manipulation functions and optimizations. This i
 
 ## Props
 
-#### `parent` **(required)**
+#### `form` **(required)**
 
 The parent form which contains the array field to create a array child form for.
 

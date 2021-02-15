@@ -3,7 +3,7 @@ If the default input types (FormInput, FormSelect ...) do not provide enough fun
 
 ![custom input](https://raw.githubusercontent.com/wiki/CodeStix/typed-react-form/images/custominput.gif)
 
-Custom input showing an error when needed, paints gray background when modified, gets disabled when submitting.
+Custom input that shows an error when needed, paints gray background when modified, gets disabled when submitting and shows its defaultValue as a placeholder. You can tweak this custom input further by implementing transformations for different input types, allowing `HTMLInputAttributes` etc.
 
 ```jsx
 function CustomInput<T>(props: { form: FormState<T>; name: keyof T; children?: React.ReactNode }) {
@@ -92,3 +92,31 @@ function ExampleForm() {
 }
 ```
 
+## Example: Submit button that disables when unmodified/error
+
+![live updating form values](https://raw.githubusercontent.com/wiki/CodeStix/typed-react-form/images/submitbutton.gif)
+
+```jsx
+function FormExample() {
+    const form = useForm(
+        {
+            name: "John"
+        },
+        { isSubmitting: false },
+        (values) => ({ name: values.name.length < 3 ? "Name must be longer" : undefined }) // Example validator
+    );
+    return (
+        <form
+            onSubmit={(ev) => {
+                ev.preventDefault();
+                console.log("save", form.values);
+                form.setDefaultValues(form.values);
+            }}
+        >
+            <FormInput form={form} name="name" />
+            {/* Listen for any change on the form */}
+            <AnyListener form={form} render={(form) => <button disabled={!form.dirty || form.error}>Save</button>} />
+        </form>
+    );
+}
+```

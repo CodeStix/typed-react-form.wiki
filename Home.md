@@ -47,18 +47,13 @@ Find your next step here:
     - [Using FormSelect](https://github.com/CodeStix/typed-react-form/wiki/FormSelect)
     - [Using FormError](https://github.com/CodeStix/typed-react-form/wiki/FormError)
     - [Toggling a field using checkbox](https://github.com/CodeStix/typed-react-form/wiki/Toggling-a-field)
-    - [Creating custom inputs like FormInput](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs)
-    - [Creating live updating JSON component](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs)
+    - [Creating custom inputs like FormInput, FormSelect ...](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-custom-input)
 - Object/array fields
     - [Using Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
     - [Using Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) 
 - ~~[Using validators](https://github.com/CodeStix/typed-react-form/wiki/Validators)~~ Documentation WIP
     - ~~[Using yup](https://github.com/CodeStix/typed-react-form/wiki/yup)~~ Documentation WIP
+- [Submit button that disables when unmodified/error](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
+- [Creating live updating JSON component](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
 - [Using with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
 - [isSubmitting and custom global form state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false)
-
-
-
-
-
-
