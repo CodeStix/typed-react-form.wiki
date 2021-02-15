@@ -38,4 +38,4 @@ True if you want to validate each time a value changes, when false, you have to 
 
 ## Returns
 
-A `FormState` object.
+A [`FormState`](https://github.com/CodeStix/typed-react-form/wiki/FormState) object.

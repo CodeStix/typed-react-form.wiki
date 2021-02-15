@@ -58,3 +58,26 @@ Find your next step here:
 - [Creating live updating JSON component](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
 - [Using with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
 - [isSubmitting and custom global form state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false)
+
+
+## Reference
+
+- Classes
+    - [FormState](https://github.com/CodeStix/typed-react-form/wiki/FormState)
+    - [ChildFormState](https://github.com/CodeStix/typed-react-form/wiki/FormState#childformstate)
+- Hooks
+    - [useForm](https://github.com/CodeStix/typed-react-form/wiki/useForm)
+    - [useChildForm](https://github.com/CodeStix/typed-react-form/wiki/useChildForm)
+    - [useListener](https://github.com/CodeStix/typed-react-form/wiki/useListener)
+    - [useAnyListener](https://github.com/CodeStix/typed-react-form/wiki/useAnyListener)
+    - [useArrayForm](https://github.com/CodeStix/typed-react-form/wiki/useArrayForm)
+- Components
+    - [ChildForm](https://github.com/CodeStix/typed-react-form/wiki/ChildForm)
+    - [Listener](https://github.com/CodeStix/typed-react-form/wiki/Listener)
+    - [AnyListener](https://github.com/CodeStix/typed-react-form/wiki/AnyListener)
+    - [ArrayForm](https://github.com/CodeStix/typed-react-form/wiki/ArrayForm)
+- Form element components
+    - [FormInput](https://github.com/CodeStix/typed-react-form/wiki/FormInput)
+    - [FormSelect](https://github.com/CodeStix/typed-react-form/wiki/FormSelect)
+    - [FormTextArea](https://github.com/CodeStix/typed-react-form/wiki/FormTextArea)
+    - [FormError](https://github.com/CodeStix/typed-react-form/wiki/FormError)

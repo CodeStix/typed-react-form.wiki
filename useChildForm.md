@@ -16,7 +16,7 @@ The name of a field in the parent form to create a child form for.
 
 ## Returns
 
-A `ChildFormState` object.
+A [`ChildFormState`](https://github.com/CodeStix/typed-react-form/wiki/FormState) object.
 
 ## Usage
 
