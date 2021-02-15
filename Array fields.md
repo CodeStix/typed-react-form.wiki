@@ -45,9 +45,10 @@ function NotesList() {
 }
 ```
 
-
-
 ✔️ **Dynamic object array field using `ArrayForm`**
+
+Remember: this is all type checked!
+
 ```jsx
 function ShoppingListForm() {
     const form = useForm({

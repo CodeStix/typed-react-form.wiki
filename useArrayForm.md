@@ -29,3 +29,7 @@ An object, containing the following fields:
 - `move(from, to)`: Function that moves an item in the array
 - `swap(index, newIndex)`: Function that swaps 2 items in the array.
 - `append(value)`: Function that appends an item to the end of the array.
+
+## Usage
+
+See [Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) for useful examples.

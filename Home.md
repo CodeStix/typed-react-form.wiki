@@ -14,6 +14,8 @@ Example of a simple type-safe form consisting of 2 fields, `firstName` and `last
 **When using `FormInput` it is required to pass the form, this is needed for type-checking.**
 
 ```jsx
+import { useForm, FormInput } from "typed-react-form";
+
 function BasicFormExample() {
     // Use the useForm hook to create a new form state mananger. First parameter are the default values.
     const form = useForm({ firstName: "", lastName: "" });
@@ -48,11 +50,10 @@ Find your next step here:
     - [Using FormError](https://github.com/CodeStix/typed-react-form/wiki/FormError)
     - [Toggling a field using checkbox](https://github.com/CodeStix/typed-react-form/wiki/Toggling-a-field)
     - [Creating custom inputs like FormInput, FormSelect ...](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-custom-input)
-- Object/array fields
-    - [Using Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
-    - [Using Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) 
+- [Using Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
+- [Using Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) 
 - [Using validators](https://github.com/CodeStix/typed-react-form/wiki/Validation)
-    - [Using yup](https://github.com/CodeStix/typed-react-form/wiki/yup)
+    - [With yup](https://github.com/CodeStix/typed-react-form/wiki/yup)
 - [Submit button that disables when unmodified/error](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
 - [Creating live updating JSON component](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
 - [Using with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
