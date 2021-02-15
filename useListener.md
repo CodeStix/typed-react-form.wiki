@@ -12,7 +12,7 @@ interface Bread {
     size: number;
 }
 
-// Always create a new component when using typed-react-form hooks
+// Always create a new component when using listener hooks
 function BreadSizeVisualizer(props: { form: FormState<Bread> }) {
     // Listen for changes on the size field, behaves exactly like useState
     const { value } = useListener(props.form, "size");
