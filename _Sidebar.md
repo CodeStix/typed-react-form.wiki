@@ -1,3 +1,4 @@
+- [Home](https://github.com/CodeStix/typed-react-form/wiki/)
 - Guides
     - [Form fields](https://github.com/CodeStix/typed-react-form/wiki/FormInput)
         - [FormInput](https://github.com/CodeStix/typed-react-form/wiki/FormInput)
