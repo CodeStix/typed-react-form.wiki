@@ -1,6 +1,16 @@
-A type-safe version of the default `input` element.
+A stateful, type-checked form `input` element.
 
-The input transforms input values based on the `type` prop, which **currently supports the following input types**:
+The input transforms its value based on the `type` prop, which **currently supports the following input types**:
+
+- `text`
+- `number`
+- `date` (Date and number timestamp)
+- `checkbox`
+- `radio`
+
+It is allowed to use multiple inputs on the same field, all of them will be synchronized.
+
+## Examples
 
 ```jsx
 const form = useForm({

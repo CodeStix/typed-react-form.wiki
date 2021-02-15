@@ -1,4 +1,4 @@
-A typed version of the default `select` element.
+A stateful, type-checked form `select` element.
 
 ```jsx
 const form = useForm({

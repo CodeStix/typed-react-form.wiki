@@ -20,4 +20,4 @@ A `ChildFormState` object.
 
 ## Usage
 
-See [Object fields]() for useful examples.
+See [Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields) for useful examples.

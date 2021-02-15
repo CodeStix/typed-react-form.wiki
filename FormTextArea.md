@@ -1,4 +1,4 @@
-A typed component that wraps the default `textarea` element.
+A stateful, type-checked form `textarea` element.
 
 ```jsx
 const form = useForm({

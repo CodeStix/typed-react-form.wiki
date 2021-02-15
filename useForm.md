@@ -1,12 +1,14 @@
 Creates a new form state manager. This hook does never cause a rerender.
 
-`useForm(defaultValues, defaultState, validator?, validateOnChange = true)`
+`useForm(defaultValues, defaultState = {isSubmitting: false}, validator?, validateOnChange = true)`
 
 ## Parameters
 
 #### `defaultValues` **(required)**
 
 The initial values of the form. When this parameter changes, the form's default values are updated too. (props/state change)
+
+---
 
 #### `defaultState` **(optional, {isSubmitting: false})**
 
@@ -20,9 +22,13 @@ const form = useForm({ name: "John" }); // form.state = { isSumitting: false } b
 const form = useForm({ name: "John" }, { isSubmitting: false, isLoading: false });
 ```
 
+---
+
 #### `validator` **(optional)**
 
 The validator of this form, which is a function that accepts form values and returns errors for these values in the same object structure.
+
+---
 
 #### `validateOnChange` **(optional, true)**
 

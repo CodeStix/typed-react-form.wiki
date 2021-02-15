@@ -3,7 +3,7 @@ To create dynamic array fields, you should use the `ArrayForm` component or `use
 - [ArrayForm](https://github.com/CodeStix/typed-react-form/wiki/ArrayForm)
 - [useArrayForm](https://github.com/CodeStix/typed-react-form/wiki/useArrayForm)
 
-If you have an array field with a constant size, you should probably just use `ChildForm`.
+If you have an array field with a constant size, you should probably just use `ChildForm`. (See bottom for examples)
 
 ## Dynamic array examples
 
@@ -167,12 +167,13 @@ function ShoppingListItemForm(props: { parent: FormState<ShoppingListItem[]>; in
 
 ## Fixed array example
 
-A fixed array always has the same size, `ChildForm` can be used, and the index into the array can be given using the name prop.
+A fixed array always has the same size, `ChildForm` is used, and the index into the array is given using the name prop.
 
 ✔️ **Fixed array field containing strings**
 ```jsx
 function AnswerForm() {
     const form = useForm({
+        // Always 3 items in array
         answers: ["", "", ""]
     });
     return (
@@ -185,20 +186,22 @@ function AnswerForm() {
             <ChildForm
                 parent={form}
                 name="answers"
-                render={(form) =>
-                    form.values.map((_, i) => (
-                        <div key={i}>
-                            <p>Answer {i + 1}</p>
-                            <FormInput form={form} name={i} type="text" />
-                        </div>
-                    ))
-                }
+                render={(form) => (
+                    <div>
+                        {/* Use array index as field name */}
+                        <p>Answer 1</p>
+                        <FormInput form={form} name={0} type="text" />
+                        <p>Answer 2</p>
+                        <FormInput form={form} name={1} type="text" />
+                        <p>Answer 3</p>
+                        <FormInput form={form} name={2} type="text" />
+                    </div>
+                )}
             />
             <button>Submit</button>
         </form>
     );
 }
-
 ```
 
 ✔️ **Fixed array field containing objects**
