@@ -1,7 +1,65 @@
-## Example: Form JSON component
+## Example: Custom input
+If the default input types (FormInput, FormSelect ...) do not provide enough functionality for you, you should create a custom input component.
+
+![custom input](https://raw.githubusercontent.com/wiki/CodeStix/typed-react-form/images/custominput.gif)
+
+Custom input showing an error when needed, paints gray background when modified, gets disabled when submitting.
 
 ```jsx
-// Take a form with any containing any values
+function CustomInput<T>(props: { form: FormState<T>; name: keyof T; children?: React.ReactNode }) {
+    const { value, error, dirty, setValue, state, defaultValue } = useListener(props.form, props.name);
+
+    // You should probably implement some value transformations instead of using 'as any' (for number and date fields ...)
+    return (
+        <label style={{ display: "block" }}>
+            {props.children}
+            <input
+                style={{ border: error ? "1px solid red" : undefined, background: dirty ? "#eee" : undefined }}
+                disabled={state.isSubmitting}
+                placeholder={defaultValue as any}
+                value={value as any}
+                onChange={(ev) => setValue(ev.target.value as any)}
+            />
+            {error && <p style={{ color: "red" }}>{error}</p>}
+        </label>
+    );
+}
+
+function ExampleForm() {
+    const form = useForm(
+        {
+            firstName: "John",
+            lastName: "Pineapple"
+        },
+        { isSubmitting: false },
+        (values) => ({ firstName: values.firstName.length < 3 ? "Firstname must be longer!" : undefined }) // Example validator
+    );
+    return (
+        <form
+            style={{ margin: "1em" }}
+            onReset={() => form.resetAll()}
+            onSubmit={async (ev) => {
+                ev.preventDefault();
+                if (form.error) return;
+                form.setState({ isSubmitting: true });
+                console.log("submit", form.values);
+            }}
+        >
+            <CustomInput form={form} name="firstName" />
+            <CustomInput form={form} name="lastName" />
+            <button>Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    );
+}
+```
+
+## Example: Form JSON component
+
+![live updating form values](https://raw.githubusercontent.com/wiki/CodeStix/typed-react-form/images/jsoncomponent.gif)
+
+```jsx
+// Take a form containing any values
 function FormJson(props: { form: FormState<any> }) {
     // Listen for all changes on the form
     const { values } = useAnyListener(props.form);
@@ -24,8 +82,10 @@ function ExampleForm() {
         >
             <FormInput form={form} name="name" />
             <FormInput type="number" form={form} name="age" />
-            {/* Pass the form */}
+            {/* Use your component, pass the form */}
             <FormJson form={form} />
+            {/* Using AnyListener, provides the same functionality */}
+            <AnyListener form={form} render={({ values }) => <pre>{JSON.stringify(values, null, 2)}</pre>} />
             <button>Submit</button>
         </form>
     );

@@ -47,7 +47,8 @@ Find your next step here:
     - [Using FormSelect](https://github.com/CodeStix/typed-react-form/wiki/FormSelect)
     - [Using FormError](https://github.com/CodeStix/typed-react-form/wiki/FormError)
     - [Toggling a field using checkbox](https://github.com/CodeStix/typed-react-form/wiki/Toggling-a-field)
-    - ~~[Creating custom inputs like FormInput]()~~ Documentation WIP
+    - [Creating custom inputs like FormInput](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs)
+    - [Creating live updating JSON component](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs)
 - Object/array fields
     - [Using Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
     - [Using Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) 
@@ -55,7 +56,6 @@ Find your next step here:
     - ~~[Using yup](https://github.com/CodeStix/typed-react-form/wiki/yup)~~ Documentation WIP
 - [Using with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
 - [isSubmitting and custom global form state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false)
-- ~~[Creating live updating JSON component]()~~ Documentation WIP
 
 
 
