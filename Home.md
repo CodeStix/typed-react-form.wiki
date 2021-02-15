@@ -53,7 +53,7 @@ Find your next step here:
 - [Using Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
 - [Using Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) 
 - [Using validators](https://github.com/CodeStix/typed-react-form/wiki/Validation)
-    - [With yup](https://github.com/CodeStix/typed-react-form/wiki/yup)
+    - [Using yup](https://github.com/CodeStix/typed-react-form/wiki/yup)
 - [Submit button that disables when unmodified/error](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
 - [Creating live updating JSON component](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
 - [Using with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
