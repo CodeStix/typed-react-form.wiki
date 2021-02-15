@@ -41,17 +41,20 @@ function BasicFormExample() {
 
 Tweak the basic example to your desire!
 Find your next step here:
-- [Using FormInput, checkboxes, radio buttons](https://github.com/CodeStix/typed-react-form/wiki/FormInput)
-- [Using FormTextArea](https://github.com/CodeStix/typed-react-form/wiki/FormTextArea)
-- [Using FormSelect](https://github.com/CodeStix/typed-react-form/wiki/FormSelect)
-- [Using FormError](https://github.com/CodeStix/typed-react-form/wiki/FormError)
-- [Using Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
-- [Using Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) 
-- [Using validators](https://github.com/CodeStix/typed-react-form/wiki/Validators)
-- [Toggling a object field using checkbox](https://github.com/CodeStix/typed-react-form/wiki/Toggling-a-field)
+- Inputs
+    - [Using FormInput, checkboxes, radio buttons](https://github.com/CodeStix/typed-react-form/wiki/FormInput)
+    - [Using FormTextArea](https://github.com/CodeStix/typed-react-form/wiki/FormTextArea)
+    - [Using FormSelect](https://github.com/CodeStix/typed-react-form/wiki/FormSelect)
+    - [Using FormError](https://github.com/CodeStix/typed-react-form/wiki/FormError)
+    - [Toggling a field using checkbox](https://github.com/CodeStix/typed-react-form/wiki/Toggling-a-field)
+    - ~~[Creating custom inputs like FormInput]()~~ Documentation WIP
+- Object/array fields
+    - [Using Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
+    - [Using Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) 
+- ~~[Using validators](https://github.com/CodeStix/typed-react-form/wiki/Validators)~~ Documentation WIP
+    - ~~[Using yup](https://github.com/CodeStix/typed-react-form/wiki/yup)~~ Documentation WIP
 - [Using with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
 - [isSubmitting and custom global form state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false)
-- ~~[Creating custom inputs like FormInput]()~~ Documentation WIP
 - ~~[Creating live updating JSON component]()~~ Documentation WIP
 
 
