@@ -38,25 +38,25 @@ See [`useForm`](https://github.com/CodeStix/typed-react-form/wiki/useForm) for a
 
 ---
 
-#### `dirty` (`boolean`) **(readonly)**
+#### `dirty` **(readonly)**
 
 Has any field in this form been modified?
 
 ---
 
-#### `error` (`boolean`) **(readonly)**
+#### `error` **(readonly)**
 
 Is there any error in this form?
 
 ---
 
-#### `empty` (`boolean`) **(readonly)**
+#### `empty` **(readonly)**
 
 Are this form's values `null/undefined` or `{}`? Happens when its parent object field was set to `null/undefined` or `{}`.
 
 ---
 
-#### `validateOnChange` (`boolean`)
+#### `validateOnChange`
 
 Validate on value change?
 
@@ -139,7 +139,9 @@ Updates the state of this form, this causes every input to rerender. This also u
 
 - `newState` **(required)**: The new form state.
 
-### `notifyChild/notifyParent` parameters **(Advanced)**
+---
+
+### notifyChild/notifyParent parameters **(Advanced)**
 
 A lot of functions have the parameters `notifyChild/notifyParent`, these parameters tells the form if the action that was just done has to notify parent or child forms. **Parent and child forms are always notified by default**
 
@@ -147,14 +149,14 @@ This can be useful if you only want to reset a child form, but not its parent fo
 
 ## ChildFormState
 
-ChildFormState inherits from FormState, and provides the following properties:
+ChildFormState inherits from FormState, and provides these additional properties:
 
-#### `parent` (`FormState`)
+#### `parent`
 
-The parent form of this form.
+The parent form of this form. Which is a `FormState` or `ChildFormState` instance.
 
 ---
 
-#### `name` (`string`)
+#### `name`
 
 The name of this form, which is the name of the field in the parent form which this child form represents. 

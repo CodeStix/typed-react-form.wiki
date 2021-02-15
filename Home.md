@@ -9,7 +9,7 @@ yarn add typed-react-form
 
 ## Step 2: Basic form setup
 
-Example of a simple type-safe form consisting of 2 fields, `firstName` and `lastName`. Logs resulting object to the console on submit.
+Example of a simple type-checked form consisting of 2 fields, `firstName` and `lastName`. Logs resulting object to the console on submit.
 
 **When using `FormInput` it is required to pass the form, this is needed for type-checking.**
 
@@ -43,21 +43,21 @@ function BasicFormExample() {
 
 Tweak the basic example to your desire!
 Find your next step here:
-- Inputs
+- [Inputs](https://github.com/CodeStix/typed-react-form/wiki/FormInput)
     - [Using FormInput, checkboxes, radio buttons](https://github.com/CodeStix/typed-react-form/wiki/FormInput)
     - [Using FormTextArea](https://github.com/CodeStix/typed-react-form/wiki/FormTextArea)
     - [Using FormSelect](https://github.com/CodeStix/typed-react-form/wiki/FormSelect)
     - [Using FormError](https://github.com/CodeStix/typed-react-form/wiki/FormError)
     - [Toggling a field using checkbox](https://github.com/CodeStix/typed-react-form/wiki/Toggling-a-field)
-    - [Creating custom inputs like FormInput, FormSelect ...](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-custom-input)
+    - [Example: creating custom inputs like FormInput, FormSelect ...](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-custom-input)
 - [Using Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
 - [Using Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields) 
 - [Using validators](https://github.com/CodeStix/typed-react-form/wiki/Validation)
     - [Using yup](https://github.com/CodeStix/typed-react-form/wiki/yup)
-- [Submit button that disables when unmodified/error](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
-- [Creating live updating JSON component](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
-- [Using with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
-- [isSubmitting and custom global form state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false)
+- [Example: creating a submit button that disables when unmodified/error](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
+- [Example: creating a component which shows the current form values in JSON](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-form-json-component)
+- [Usage with styled-components](https://github.com/CodeStix/typed-react-form/wiki/Problem-with-styled-components)
+- [isSubmitting and custom form state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false)
 
 
 ## Reference
