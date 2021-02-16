@@ -1,6 +1,6 @@
 **typed-react-form** has built-in support for [yup](https://github.com/jquense/yup). This is a validation library which makes it mush easier to validate data.
 
-Use the `yupValidator(yupSchema, options?)` validator wrapper to enable yup support.
+Use the `yupValidator(yupSchema, options?)` helper function to create a validator function for your yup schema.
 
 ## Parameters
 
