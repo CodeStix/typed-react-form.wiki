@@ -25,7 +25,7 @@ function NotesList() {
                 name="notes"
                 render={({ form, values, append, remove }) => (
                     <>
-                        {values.map((_, i) => (
+                        {values.map((_, i) => ( // You should use other key than index whenever possible!
                             <div key={i}>
                                 <FormInput form={form} name={i} />
                                 <button type="button" onClick={() => remove(i)}>
@@ -76,7 +76,7 @@ function ShoppingListForm() {
 
                         {values.map((_, i) => (
                             <ChildForm // Create a child form for each item in the array, because each array item is an object.
-                                key={i} // You should use other key instead of index
+                                key={i} // You should use other key than index whenever possible!
                                 parent={form} // Pass the parent form
                                 name={i} // Pass the current index as the name
                                 render={(form) => (
