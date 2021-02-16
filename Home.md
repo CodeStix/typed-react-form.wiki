@@ -20,6 +20,7 @@ function BasicFormExample() {
     // Use the useForm hook to create a new form state mananger. First parameter are the default values.
     const form = useForm({ firstName: "", lastName: "" });
     return (
+        // Use normal form element
         <form
             onSubmit={(ev) => {
                 // Prevent the form from reloading the page
@@ -28,7 +29,7 @@ function BasicFormExample() {
                 console.log("submit", form.values);
             }}
         >
-            {/* Use FormInput to create a type-safe and stateful <input />, it is required to pass form */}
+            {/* Use FormInput to create a type-checked and stateful <input />, it is required to pass form as prop */}
             <FormInput form={form} type="text" name="firstName" />
             <FormInput form={form} type="text" name="lastName" />
 
