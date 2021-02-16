@@ -9,15 +9,15 @@ yarn add typed-react-form
 
 ## Step 2: Basic form setup
 
-Example of a simple type-checked form consisting of 2 fields, `firstName` and `lastName`. Logs resulting object to the console on submit.
+Example of a simple type-checked form consisting of 2 fields, `firstName` and `lastName`. 
 
-**When using `FormInput` it is required to pass the form, this is needed for type-checking.**
+**When using `FormInput`, it is required to pass the form as a prop, this is needed for type-checking.**
 
 ```jsx
 import { useForm, FormInput } from "typed-react-form";
 
 function BasicFormExample() {
-    // Use the useForm hook to create a new form state mananger. First parameter are the default values.
+    // Use the useForm hook to create a new form state mananger. First parameter contains the default values.
     const form = useForm({ firstName: "", lastName: "" });
     return (
         // Use normal form element
@@ -29,7 +29,8 @@ function BasicFormExample() {
                 console.log("submit", form.values);
             }}
         >
-            {/* Use FormInput to create a type-checked and stateful <input />, it is required to pass form as prop */}
+            {/* Use FormInput to create a type-checked and stateful <input />, make sure you pass form as a prop */}
+            {/* The name prop is type-checked! */}
             <FormInput form={form} type="text" name="firstName" />
             <FormInput form={form} type="text" name="lastName" />
 
