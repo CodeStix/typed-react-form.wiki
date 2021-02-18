@@ -26,7 +26,7 @@ const form = useForm({ name: "John" }, { isSubmitting: false, isLoading: false }
 
 #### `validator` **(optional)**
 
-The validator of this form, which is a function that accepts form values and returns errors for these values in the same object structure.
+The validator of this form, which is a function that accepts form values and returns errors for these values in the same object structure. **This function can be async.**
 
 See [validation](https://github.com/CodeStix/typed-react-form/wiki/Validation).
 

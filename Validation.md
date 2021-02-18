@@ -12,6 +12,7 @@ interface LoginRequest {
     password: string;
 }
 
+// May be async if needed
 function loginValidator(values: LoginRequest): ErrorMap<LoginRequest, string> {
     // Example validator logic, the returned error object should follow the same structure as the values object.
     return {
