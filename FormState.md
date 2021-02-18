@@ -50,12 +50,6 @@ Is there any error in this form?
 
 ---
 
-#### `empty` **(readonly)**
-
-Are this form's values `null/undefined` or `{}`? Happens when its parent object field was set to `null/undefined` or `{}`.
-
----
-
 #### `validateOnChange`
 
 Validate on value change?

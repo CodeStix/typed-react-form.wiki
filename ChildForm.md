@@ -22,4 +22,4 @@ A function that renders, and creates inputs for the child form, which is passed 
 
 You can also use this component on array fields (index as name), but [`ArrayForm`](https://github.com/CodeStix/typed-react-form/wiki/ArrayForm) or [`useArrayForm`](https://github.com/CodeStix/typed-react-form/wiki/useArrayForm) is preferred when you want to create [dynamic array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields). It provides useful array manipulation functions and optimizations.
 
-This component does not render its content when the form is empty (happens when its field has been assigned `null`, `undefined` or `{}`).
+This component does not render its content when the form is empty (happens when its parent field has been assigned `null`, `undefined` or `{}`).
