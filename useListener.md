@@ -64,10 +64,9 @@ function BreadForm() {
 ```
 ### Parameters
 
-`useListener(form, name, onlyOnSetValues = false)`
+`useListener(form, name)`
 - `form` **(required)**: the form which contains the field to listen to.
 - `name` **(required)**: the name of the field to listen for. 
-- `onlyOnSetValues` **(optional, false)**: true if you only want to rerender when all the form values got updated at once.
 
 ### Return value
 
@@ -84,5 +83,5 @@ Returns a object containing the following fields, which you can destruct:
 }
 
 // Example usage
-const { value, setValue } = useListener(form, "fieldname");
+const { value, setValue, error } = useListener(form, "fieldname");
 ```

@@ -62,9 +62,8 @@ function BreadForm() {
 
 ### Parameters
 
-`useListener(form, name, onlyOnSetValues = false)`
+`useAnyListener(form)`
 - `form` **(required)**: the form to listen for.
-- `onlyOnSetValues` **(optional, false)**: true if you only want to rerender when all the form values got updated at once.
 
 ### Return value
 

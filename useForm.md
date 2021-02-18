@@ -1,6 +1,6 @@
-Creates a new form state manager. This hook does never cause a rerender.
+Creates a new form state manager. This hook does not cause a rerender.
 
-`useForm(defaultValues, defaultState = {isSubmitting: false}, validator?, validateOnChange = true)`
+`useForm(defaultValues, defaultState = {isSubmitting: false}, validator?, validateOnMount = false, validateOnChange = true)`
 
 ## Parameters
 
@@ -29,6 +29,12 @@ const form = useForm({ name: "John" }, { isSubmitting: false, isLoading: false }
 The validator of this form, which is a function that accepts form values and returns errors for these values in the same object structure.
 
 See [validation](https://github.com/CodeStix/typed-react-form/wiki/Validation).
+
+---
+
+#### `validateOnMount` **(optional, false)**
+
+True if you want to validate when the form mounts.
 
 ---
 

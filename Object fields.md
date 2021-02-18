@@ -42,7 +42,7 @@ function PersonForm() {
 }
 ```
 
-**✔️ useChildForm without seperate component**
+**✔️ `useChildForm` without seperate component**
 
 ```jsx
 function PersonForm() {
@@ -68,7 +68,7 @@ function PersonForm() {
 }
 ```
 
-**✔️ useChildForm with seperate component**
+**✔️ `useChildForm` with seperate component**
 
 ```jsx
 interface Person {
