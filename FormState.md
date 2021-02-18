@@ -81,17 +81,17 @@ Sets a field value or default value.
 
 #### `setValues(values, validate = true, isDefault = false, notifyChild = true, notifyParent = true)`
 
-Sets values or default values of a form.
+Sets values *OR* default values for a form.
 
-- `values` **(required)**: The new values to set on this form.
+- `values` **(required)**: The new values/default values to set on this form.
 - `validate` **(optional, true)**: Validate? Does not override `validateOnChange`.
-- `isDefault` **(optional, false)**: When true, updates the default values instead of the normal values.
+- `isDefault` **(optional, false)**: When true, updates the default values instead of the normal values. Only updates one or the other, to set both at the same time, use `setDefaultValues()` or 2 function calls.
 
 ---
 
 #### `setDefaultValues(values, validate = true, notifyChild = true, notifyParent = true)`
 
-Sets default values for a form. Convenience wrapper around `setValues`.
+Set both values *AND* default values for a form. If you only want to set default values, use `setValues(...,...,true)`.
 
 - `values` **(required)**: The new values to set on this form.
 - `validate` **(optional, true)**: Validate? Does not override `validateOnChange`.
