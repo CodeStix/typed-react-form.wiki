@@ -41,6 +41,10 @@ function BasicFormExample() {
 }
 ```
 
+It is important to know that you shouldn't use `useState` together with **typed-react-form** hooks and large forms, because a state change will rerender the whole form. This library is build upon the fact that only the things that change should rerender. This is what makes it very fast.
+
+If you want custom state in a large form, you should take a look at [custom form state](https://github.com/CodeStix/typed-react-form/wiki/useForm#defaultstate-optional-issubmitting-false).
+
 ## Step 3: It's your turn
 
 Tweak the basic example to your desire!
