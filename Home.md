@@ -1,6 +1,10 @@
 # Getting started
 
+Welcome to the **typed-react-form** documentation!
+
 ## Step 1: Install
+
+Begin by installing the package into your React project:
 
 ```
 npm install --save typed-react-form
@@ -9,9 +13,19 @@ yarn add typed-react-form
 
 ## Step 2: Basic form setup
 
-Example of a simple type-checked form consisting of 2 fields, `firstName` and `lastName`. 
+A form always starts with the `useForm` hook call, this function returns a form, which you must then give to all your inputs (this is required for type-checking). 
 
-**When using `FormInput`, it is required to pass the form as a prop, this is needed for type-checking.**
+All of the form hook (`useForm`, `useChildForm` ...) must be called, unconditionally, at the start of your component, just like the normal React hooks.
+
+```jsx
+import { useForm } from "typed-react-form";
+
+function MyForm() {
+    const form = useForm();
+}
+```
+
+Example of a simple type-checked form consisting of 2 fields, `firstName` and `lastName`. 
 
 ```jsx
 import { useForm, FormInput } from "typed-react-form";
