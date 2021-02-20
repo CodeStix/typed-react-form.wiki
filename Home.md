@@ -1,6 +1,6 @@
 # Getting started
 
-Welcome to the **typed-react-form** documentation!
+Welcome to the **typed-react-form** documentation! 😄 
 
 ## Step 1: Install
 
@@ -11,9 +11,11 @@ npm install --save typed-react-form
 yarn add typed-react-form
 ```
 
+This library works with both **Javascript** and **Typescript**. **Typescript** is certainly preferred because of the enforced type-checking! 
+
 ## Step 2: Creating a form
 
-### `useForm` hook
+### Using the `useForm` hook
 
 A form always starts with the `useForm` hook call, this function returns a form state manager ([FormState](https://github.com/CodeStix/typed-react-form/wiki/FormState)), which you must then pass to all your inputs (this is required for type-checking). 
 
@@ -29,9 +31,9 @@ function MyForm() {
 }
 ```
 
-### Submitting
+### Creating the submit handler
 
-**typed-react-form** does not expose any submit events or helpers, you must implement your own submitting system. This is typically done by using the `<form>` html element with the `onSubmit` event and using a submit button.
+**typed-react-form** does not expose any submit events or helpers, you must implement your own submitting procedure. This is typically done by using the `<form>` html element with the `onSubmit` event and using a submit button.
 
 ✔️ **`<form>` element with `onSubmit` event**
 ```jsx
@@ -59,7 +61,9 @@ function MyForm() {
 
 ```
 
-### Inputs
+You can also just use a `<button>` and submitting in the button's `onClick` handler, but this event does not fire when pressing enter in a text input!
+
+### Creating inputs
 
 This library is build upon the fact that only the things that change should rerender (~refresh), for example: when the *name* field changes, only the inputs that use *name* field will rerender.
 
@@ -72,12 +76,6 @@ You are now ready to create inputs, this library provides the following built-in
 - [FormTextArea](https://github.com/CodeStix/typed-react-form/wiki/FormTextArea)
 
 **When these inputs do not satisfy your needs**, you can always [create your own](https://github.com/CodeStix/typed-react-form/wiki/Custom-inputs#example-custom-input). These built-in components are just abstractions around hook calls.
-
-**When you have an object or array field**, you need to *unwrap* this field by using a child/array form. When *unwrapped* you can use the inputs above.
-
-- [Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
-- [Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields)
-
 
 ✔️ **Example type-checked form consisting of 2 fields**
 ```jsx
@@ -112,9 +110,14 @@ function MyForm() {
 }
 ```
 
+**When you have an object or array field**, you need to *unwrap* this field by using a child/array form. When *unwrapped* you can use the inputs above.
+
+- [Object fields](https://github.com/CodeStix/typed-react-form/wiki/Object-fields)
+- [Array fields](https://github.com/CodeStix/typed-react-form/wiki/Array-fields)
+
 ## Step 3: It's your turn
 
-Tweak the basic example to your desire!
+Tweak the above example to your desire!
 
 **Find your next step here:**
 - [Inputs](https://github.com/CodeStix/typed-react-form/wiki/FormInput)
