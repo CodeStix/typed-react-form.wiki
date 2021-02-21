@@ -4,6 +4,8 @@
 
 ✔️ **Toggle string field using checkbox**
 ```jsx
+import { useForm, FormInput } from "typed-react-form";
+
 function ToggleForm() {
     const form = useForm({
         name: "codestix"
