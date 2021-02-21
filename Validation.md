@@ -1,5 +1,3 @@
-import { useForm, FormInput, FormError, AnyListener, ErrorMap } from "typed-react-form";
-
 A validator is a function that takes form values, and returns errors for these values in the same object structure.
 
 You can use a validator by passing it to the [`useForm`](https://github.com/CodeStix/typed-react-form/wiki/useForm) hook.
@@ -9,6 +7,8 @@ Its it recommended to use a validation library, as this makes the process of val
 ## Example
 
 ```jsx
+import { useForm, FormInput, FormError, AnyListener, ErrorMap } from "typed-react-form";
+
 interface LoginRequest {
     email: string;
     password: string;
