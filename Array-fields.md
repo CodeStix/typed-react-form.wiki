@@ -5,6 +5,8 @@ To create dynamic array fields, you should use the [`ArrayForm`](https://github.
 
 If you have an array field with a constant size, you should probably just use [`ChildForm`](https://github.com/CodeStix/typed-react-form/wiki/ChildForm). (See bottom for examples)
 
+**Note on keys**: you **should** use the index as key, this seems against nature at first, but remember that this library does not rerender each time something in the array changes. When 2 array items get swapped, it does not rerender either, only when the array size changes, it rerenders. For this reason, it is not a problem (and it's recommended) to use index as the key. (This can change in the future)
+
 ## Dynamic array examples
 
 ✔️ **Dynamic string array field using `ArrayForm`**
@@ -25,7 +27,7 @@ function NotesList() {
                 name="notes"
                 render={({ form, values, append, remove }) => (
                     <>
-                        {values.map((_, i) => ( // You should use other key than index whenever possible!
+                        {values.map((_, i) => ( // You SHOULD use index as key. See top for info.
                             <div key={i}>
                                 <FormInput form={form} name={i} />
                                 <button type="button" onClick={() => remove(i)}>
@@ -76,7 +78,7 @@ function ShoppingListForm() {
 
                         {values.map((_, i) => (
                             <ChildForm // Create a child form for each item in the array, because each array item is an object.
-                                key={i} // You should use other key than index whenever possible!
+                                key={i} // You should index as key
                                 parent={form} // Pass the parent form
                                 name={i} // Pass the current index as the name
                                 render={(form) => (
