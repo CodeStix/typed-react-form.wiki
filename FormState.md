@@ -68,7 +68,7 @@ Sets a field value or default value.
 
 - `name` **(required)**: The field name to set a value for.
 - `value` **(required)**: The new value for the field.
-- `validate` **(optional, true)**: Validate? Does not override `validateOnChange`.
+- `validate` **(optional)**: Validate? When defined, overrides `validateOnChange`. 
 - `isDefault` **(optional, false)**: When true, updates the default value instead of the normal value.
 
 ---
@@ -78,7 +78,7 @@ Sets a field value or default value.
 Sets values *OR* default values for a form.
 
 - `values` **(required)**: The new values/default values to set on this form.
-- `validate` **(optional, true)**: Validate? Does not override `validateOnChange`.
+- `validate` **(optional)**: Validate? When defined, overrides `validateOnChange`. 
 - `isDefault` **(optional, false)**: When true, updates the default values instead of the normal values. Only updates one or the other, to set both at the same time, use `setDefaultValues()` or 2 function calls.
 
 ---
@@ -88,7 +88,7 @@ Sets values *OR* default values for a form.
 Set both values *AND* default values for a form. If you only want to set default values, use `setValues(...,...,true)`.
 
 - `values` **(required)**: The new values to set on this form.
-- `validate` **(optional, true)**: Validate? Does not override `validateOnChange`.
+- `validate` **(optional)**: Validate? When defined, overrides `validateOnChange`. 
 
 ---
 
@@ -115,12 +115,12 @@ Set all the errors on this form and child forms.
 
 ---
 
-#### `resetAll(notifyChild = true, notifyParent = true)`
+#### `resetAll(validate = true, notifyChild = true, notifyParent = true)`
 Resets the values in this form to the default values. Causes validation.
 
 ---
 
-#### `reset(name, notifyChild = true, notifyParent = true)`
+#### `reset(name, validate = true, notifyChild = true, notifyParent = true)`
 Reset a specific field in this form to its default value.
 
 - `name` **(required)**: The field to reset to its default value.
