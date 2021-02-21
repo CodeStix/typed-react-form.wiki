@@ -5,7 +5,6 @@ const form = useForm(
     {
         name: "John Tester"
     },
-    { isSubmitting: false },
     (values) => ({ name: values.name.length < 5 ? "Name must be longer" : undefined }) // Example validator
 );
 

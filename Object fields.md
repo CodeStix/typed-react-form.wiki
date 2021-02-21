@@ -47,7 +47,7 @@ function PersonForm() {
 ```jsx
 function PersonForm() {
     // Create root form
-    const form = useForm({ name: "John", info: { email: "john@example.com", age: 20 } }, { isSubmitting: false });
+    const form = useForm({ name: "John", info: { email: "john@example.com", age: 20 } });
     // Create child form
     const personInfoForm = useChildForm(form, "info");
     return (
@@ -134,7 +134,6 @@ function PersonForm() {
                 },
             },
         },
-        { isSubmitting: false }
     );
     // Create child form
     const personInfoForm = useChildForm(form, "info");

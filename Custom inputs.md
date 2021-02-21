@@ -31,7 +31,6 @@ function ExampleForm() {
             firstName: "John",
             lastName: "Pineapple"
         },
-        { isSubmitting: false },
         (values) => ({ firstName: values.firstName.length < 3 ? "Firstname must be longer!" : undefined }) // Example validator
     );
     return (
@@ -102,7 +101,6 @@ function FormExample() {
         {
             name: "John"
         },
-        { isSubmitting: false },
         (values) => ({ name: values.name.length < 3 ? "Name must be longer" : undefined }) // Example validator
     );
     return (

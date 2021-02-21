@@ -16,7 +16,7 @@ function FormStringify<T>(props: { form: FormState<T> }) {
 }
 
 function BreadForm() {
-    const form = useForm<Bread>({ color: "brown", size: 58 }, { isSubmitting: false });
+    const form = useForm<Bread>({ color: "brown", size: 58 });
     return (
         <form>
             <FormInput form={form} type="text" name="color" />
@@ -31,7 +31,7 @@ function BreadForm() {
 **❌ Wrong usage (causes form rerender)**
 ```jsx
 function BreadForm() {
-    const form = useForm<Bread>({ color: "brown", size: 58 }, { isSubmitting: false });
+    const form = useForm<Bread>({ color: "brown", size: 58 });
     const { values } = useAnyListener(form); // Causes a rerender each time something changes, WRONG!!
     return (
         <form>
@@ -47,7 +47,7 @@ function BreadForm() {
 **✔️ Right usage using `AnyListener` instead of `useAnyListener`**
 ```jsx
 function BreadForm() {
-    const form = useForm<Bread>({ color: "brown", size: 58 }, { isSubmitting: false });
+    const form = useForm<Bread>({ color: "brown", size: 58 });
     return (
         <form>
             <FormInput form={form} type="text" name="color" />

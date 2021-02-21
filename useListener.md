@@ -21,7 +21,7 @@ function BreadSizeVisualizer(props: { form: FormState<Bread> }) {
 }
 
 function BreadForm() {
-    const form = useForm<Bread>({ color: "brown", size: 58 }, { isSubmitting: false });
+    const form = useForm<Bread>({ color: "brown", size: 58 });
     return (
         <form>
             <FormInput form={form} type="text" name="color" />
@@ -35,7 +35,7 @@ function BreadForm() {
 **❌ Wrong usage (causes form rerender)**
 ```jsx
 function BreadForm() {
-    const form = useForm<Bread>({ color: "brown", size: 58 }, { isSubmitting: false });
+    const form = useForm<Bread>({ color: "brown", size: 58 });
     // Causes whole form to rerender! Is not ok!
     const { value } = useListener(form, "size");
     return (
@@ -51,7 +51,7 @@ function BreadForm() {
 **✔️ Right usage using `Listener` instead of `useListener`**
 ```jsx
 function BreadForm() {
-    const form = useForm<Bread>({ color: "brown", size: 58 }, { isSubmitting: false });
+    const form = useForm<Bread>({ color: "brown", size: 58 });
     return (
         <form>
             <FormInput form={form} type="text" name="color" />

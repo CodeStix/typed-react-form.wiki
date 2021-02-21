@@ -24,8 +24,9 @@ function loginValidator(values: LoginRequest): ErrorMap<LoginRequest, string> {
 function FormExample() {
     const form = useForm<LoginRequest>(
         { email: "", password: "" }, 
-        { isSubmitting: false }, 
-        loginValidator  // Pass loginValidator to useForm
+        loginValidator,  // Pass loginValidator to useForm
+        true, // Validate on change (false by default)
+        false, // Validate on mount (false by default)
     );
     return (
         <form

@@ -33,7 +33,6 @@ const LoginRequestSchema = yup.object({
 function FormExample() {
     const form = useForm<LoginRequest>(
         { email: "", password: "" }, 
-        { isSubmitting: false }, 
         yupValidator(LoginRequestSchema) // Use the yup validator
     );
     return (
