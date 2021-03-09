@@ -1,6 +1,6 @@
 # Getting started
 
-Welcome to the **typed-react-form** documentation! 😄 
+Welcome to the **typed-react-form** documentation! 
 
 ## Step 1: Install
 
