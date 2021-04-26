@@ -1,1 +1,1 @@
-# This has moved to [https://typed-react-form.codestix.nl/](https://typed-react-form.codestix.nl/)
+# This has moved to [https://codestix.github.io/typed-react-form/](https://codestix.github.io/typed-react-form/)
